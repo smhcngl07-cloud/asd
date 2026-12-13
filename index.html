@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUNYX // ROB RUN EXTERNAL</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#07090d',
+            panel: '#0d1118',
+            surface: '#121824',
+            borderline: '#1e2736',
+            cyanaccent: '#22d3ee',
+            emeraldaccent: '#10b981',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #07090d;
+      color: #e2e8f0;
+    }
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(30, 39, 54, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 39, 54, 0.35) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- Üst Menü -->
+  <header class="sticky top-0 z-40 border-b border-borderline/80 bg-obsidian/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#" class="flex items-center gap-3">
+        <div class="flex h-9 w-9 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 font-mono text-xs font-bold text-emerald-400">
+          [X]
+        </div>
+        <div>
+          <div class="font-mono text-sm font-bold tracking-wider text-white">LUNYX // ROB RUN</div>
+          <div class="font-mono text-[11px] text-slate-400">EXTERNAL DX11 SUITE</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm text-slate-300 md:flex">
+        <a href="#ozellikler" class="transition hover:text-white">Özellikler</a>
+        <a href="#durum" class="transition hover:text-white">Durum</a>
+        <a href="#fiyatlar" class="transition hover:text-white">Fiyatlar</a>
+        <a href="#sss" class="transition hover:text-white">SSS</a>
+      </nav>
+
+      <a href="https://discord.gg/cRuceR5gCH" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-cyan-400/30 bg-cyan-500/10 px-3.5 py-2 text-xs font-semibold text-cyan-300 transition hover:bg-cyan-500/20">
+        Discord / Lisans
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero & Canlı ESP Önizleme -->
+  <section class="grid-bg border-b border-borderline">
+    <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20">
+      <div class="lg:col-span-6">
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 font-mono text-xs text-emerald-300">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          DURUM: UNDETECTED // v2.4.1
+        </div>
+
+        <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+          ROB RUN İçin Saf <span class="text-cyan-400">External</span><br />
+          <span class="text-emerald-400">C++</span> Görüş Üstünlüğü
+        </h1>
+
+        <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-300">
+          Oyun belleğine enjeksiyon yapmadan ayrı süreçte çalışan <strong class="text-white">DirectX 11 şeffaf overlay</strong> mimarisi. Sıfır kare kaybı, modüler bellek arayüzü ve gerçek zamanlı <strong class="text-cyan-300">World-to-Screen</strong> projeksiyonu ile sahadaki her hareketi net görün.
+        </p>
+
+        <div class="mt-7 flex flex-wrap items-center gap-3.5">
+          <a href="#fiyatlar" class="inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-emerald-400">
+            Şimdi Eriş →
+          </a>
+          <a href="#ozellikler" class="inline-flex items-center gap-2 rounded-lg border border-borderline bg-panel px-5 py-3 text-sm font-semibold text-slate-200 transition hover:border-slate-600 hover:bg-surface">
+            Özellikleri İncele
+          </a>
+        </div>
+
+        <div class="mt-9 grid grid-cols-3 gap-4 border-t border-borderline pt-6 font-mono">
+          <div>
+            <div class="text-lg font-bold text-white">&lt; 0.4 ms</div>
+            <div class="text-xs text-slate-400">Overlay Render Süresi</div>
+          </div>
+          <div>
+            <div class="text-lg font-bold text-cyan-300">DX11 / x64</div>
+            <div class="text-xs text-slate-400">Harici Pencere Katmanı</div>
+          </div>
+          <div>
+            <div class="text-lg font-bold text-emerald-400">0 Byte</div>
+            <div class="text-xs text-slate-400">Oyun İçi Kod Yaması</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Etkileşimli Önizleme -->
+      <div class="lg:col-span-6">
+        <div class="overflow-hidden rounded-2xl border border-borderline bg-panel shadow-2xl">
+          <div class="flex items-center justify-between border-b border-borderline bg-surface px-4 py-3 font-mono text-xs">
+            <div class="flex items-center gap-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-rose-500/80"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-amber-400/80"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-emerald-400/80"></span>
+              <span class="ml-2 text-slate-300">RobRun-Win64-Shipping.exe — Canlı Overlay Önizleme</span>
+            </div>
+            <span class="rounded bg-cyan-500/15 px-2 py-0.5 text-cyan-300">144 FPS</span>
+          </div>
+
+          <div class="relative h-80 bg-[#080b10] p-4">
+            <div class="grid-bg relative h-full w-full overflow-hidden rounded-xl border border-borderline/70">
+              <!-- Merkez Artı -->
+              <div class="pointer-events-none absolute left-1/2 top-1/2 h-4 w-4 -translate-x-1/2 -translate-y-1/2">
+                <span class="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-cyan-400/40"></span>
+                <span class="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-cyan-400/40"></span>
+              </div>
+
+              <!-- Sağ Üst Menü Kutusu -->
+              <div class="absolute right-3 top-3 w-48 rounded-lg border border-borderline bg-panel/95 p-3 font-mono text-[11px]">
+                <div class="flex items-center justify-between border-b border-borderline pb-1.5 text-cyan-300">
+                  <span>LUNYX MENU [INS]</span>
+                  <span class="text-emerald-400">ON</span>
+                </div>
+                <div class="mt-2 space-y-1 text-slate-300">
+                  <div class="flex justify-between"><span>Maks. Mesafe</span><span class="text-white">250m</span></div>
+                  <div class="flex justify-between"><span>Overlay Sync</span><span class="text-emerald-400">Aktif</span></div>
+                </div>
+              </div>
+
+              <!-- Hedef 1 -->
+              <div id="esp-target-1" class="absolute left-[22%] top-[24%] transition-opacity duration-200">
+                <div id="esp-dist-1" class="mb-1 text-center font-mono text-[11px] text-cyan-300">
+                  42m <span id="esp-hp-1" class="text-emerald-400">| 100HP</span>
+                </div>
+                <div id="esp-box-1" class="flex h-28 w-16 items-center justify-center rounded border-2 border-cyan-400 bg-cyan-400/5">
+                  <div class="h-16 w-7 rounded-full border border-cyan-300/60 bg-cyan-400/10"></div>
+                </div>
+                <svg id="esp-line-1" class="pointer-events-none mx-auto h-16 w-24 overflow-visible" viewBox="0 0 100 60">
+                  <line x1="50" y1="0" x2="115" y2="60" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.7" />
+                </svg>
+              </div>
+
+              <!-- Hedef 2 -->
+              <div id="esp-target-2" class="absolute right-[24%] top-[28%] transition-opacity duration-200">
+                <div id="esp-dist-2" class="mb-1 text-center font-mono text-[11px] text-emerald-300">
+                  118m <span id="esp-hp-2" class="text-emerald-400">| 84HP</span>
+                </div>
+                <div id="esp-box-2" class="flex h-24 w-14 items-center justify-center rounded border-2 border-emerald-400 bg-emerald-400/5">
+                  <div class="h-14 w-6 rounded-full border border-emerald-300/60 bg-emerald-400/10"></div>
+                </div>
+                <svg id="esp-line-2" class="pointer-events-none mx-auto h-16 w-24 overflow-visible" viewBox="0 0 100 60">
+                  <line x1="50" y1="0" x2="-15" y2="55" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.7" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 border-t border-borderline bg-surface px-4 py-3 font-mono text-xs">
+            <span class="text-slate-400">CANLI KONTROL:</span>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="toggleLayer('box', this)" class="rounded border border-cyan-500/40 bg-cyan-500/15 px-2.5 py-1 text-cyan-300">2D Box: AÇIK</button>
+              <button type="button" onclick="toggleLayer('line', this)" class="rounded border border-cyan-500/40 bg-cyan-500/15 px-2.5 py-1 text-cyan-300">Snapline: AÇIK</button>
+              <button type="button" onclick="toggleLayer('dist', this)" class="rounded border border-cyan-500/40 bg-cyan-500/15 px-2.5 py-1 text-cyan-300">Distance: AÇIK</button>
+              <button type="button" onclick="toggleLayer('hp', this)" class="rounded border border-cyan-500/40 bg-cyan-500/15 px-2.5 py-1 text-cyan-300">Health: AÇIK</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Durum & Changelog Şeridi -->
+    <div id="durum" class="border-t border-borderline bg-panel/70">
+      <div class="mx-auto flex max-w-6xl flex-col justify-between gap-3 px-4 py-4 font-mono text-xs sm:flex-row sm:items-center sm:px-6">
+        <div class="flex flex-wrap items-center gap-4">
+          <span class="inline-flex items-center gap-1.5 text-emerald-400">
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span> UNDETECTED
+          </span>
+          <span class="text-slate-400">|</span>
+          <span class="text-slate-200">Sürüm: <strong class="text-white">v2.4.1</strong></span>
+          <span class="text-slate-400">|</span>
+          <span class="text-slate-300">Hedef İkili: <span class="text-cyan-300">RobRun-Win64-Shipping.exe</span></span>
+        </div>
+        <div class="rounded border border-borderline bg-surface px-3 py-1.5 text-slate-300">
+          <span class="text-cyan-400">[CHANGELOG]</span> v2.4.1: ViewMatrix projeksiyon hassasiyeti ve dinamik pencere ölçekleme güncellendi.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Özellikler -->
+  <section id="ozellikler" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <div class="max-w-2xl">
+      <div class="font-mono text-xs uppercase tracking-wider text-cyan-400">Teknik Mimari</div>
+      <h2 class="mt-2 text-3xl font-bold text-white">Harici Süreç, Yüksek Performans</h2>
+      <p class="mt-2 text-sm text-slate-400">Modüler C++20 yapısı sayesinde bellek okuma, matematiksel projeksiyon ve çizim katmanları birbirinden ayrılmıştır.</p>
+    </div>
+
+    <div class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border border-borderline bg-panel p-6">
+        <div class="font-mono text-xs text-emerald-400">01 // MEMORY</div>
+        <h3 class="mt-2 text-lg font-bold text-white">Modüler Bellek Okuyucu</h3>
+        <p class="mt-2 text-sm text-slate-400"><code>IMemoryReader</code> arayüzü üzerinden izole ve okunabilir bellek erişimi; oyun dosyalarına doğrudan müdahale edilmez.</p>
+      </div>
+      <div class="rounded-xl border border-borderline bg-panel p-6">
+        <div class="font-mono text-xs text-cyan-400">02 // MATH</div>
+        <h3 class="mt-2 text-lg font-bold text-white">World-to-Screen Projeksiyon</h3>
+        <p class="mt-2 text-sm text-slate-400">3D dünya koordinatlarını ekran uzayına düşük gecikmeyle aktaran temiz matris dönüşümleri ve mesafe hesaplaması.</p>
+      </div>
+      <div class="rounded-xl border border-borderline bg-panel p-6">
+        <div class="font-mono text-xs text-emerald-400">03 // RENDER</div>
+        <h3 class="mt-2 text-lg font-bold text-white">DirectX 11 Şeffaf Overlay</h3>
+        <p class="mt-2 text-sm text-slate-400"><code>WS_EX_TOPMOST</code> ve <code>WS_EX_TRANSPARENT</code> pencere bayraklarıyla akıcı ve akıcı/sade görsel sunum.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fiyatlar (TL) -->
+  <section id="fiyatlar" class="border-y border-borderline bg-panel/50">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <div class="text-center">
+        <div class="font-mono text-xs uppercase tracking-wider text-emerald-400">Lisans Paketleri</div>
+        <h2 class="mt-2 text-3xl font-bold text-white">Süreye Göre Esnek Erişim</h2>
+        <p class="mt-2 text-sm text-slate-400">Tüm paketlerde güncel derleme erişimi ve teknik kurulum desteği yer alır.</p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- 1 Gün -->
+        <div class="flex flex-col justify-between rounded-2xl border border-borderline bg-panel p-6">
+          <div>
+            <div class="font-mono text-xs text-slate-400">1 GÜNLÜK LİSANS</div>
+            <h3 class="mt-1 text-xl font-bold text-white">Günlük</h3>
+            <div class="mt-4 flex items-baseline gap-1 font-mono">
+              <span class="text-3xl font-extrabold text-white">150</span>
+              <span class="text-sm font-semibold text-emerald-400">₺</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+              <li>• 24 Saat Tam Erişim</li>
+              <li>• DX11 2D Box &amp; Snapline</li>
+              <li>• Mesafe ve Can Göstergesi</li>
+            </ul>
+          </div>
+          <a href="https://discord.gg/cRuceR5gCH" target="_blank" rel="noopener noreferrer" class="mt-8 block rounded-lg border border-borderline bg-surface py-2.5 text-center text-sm font-semibold text-white transition hover:border-cyan-400/50">Satın Al — 150 ₺</a>
+        </div>
+
+        <!-- 1 Hafta -->
+        <div class="flex flex-col justify-between rounded-2xl border border-borderline bg-panel p-6">
+          <div>
+            <div class="font-mono text-xs text-cyan-400">7 GÜNLÜK LİSANS</div>
+            <h3 class="mt-1 text-xl font-bold text-white">Haftalık</h3>
+            <div class="mt-4 flex items-baseline gap-1 font-mono">
+              <span class="text-3xl font-extrabold text-white">350</span>
+              <span class="text-sm font-semibold text-cyan-400">₺</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+              <li>• 7 Gün Tam Erişim</li>
+              <li>• Tüm ESP Katmanları</li>
+              <li>• Güncelleme Desteği</li>
+            </ul>
+          </div>
+          <a href="https://discord.gg/cRuceR5gCH" target="_blank" rel="noopener noreferrer" class="mt-8 block rounded-lg border border-cyan-400/40 bg-cyan-500/10 py-2.5 text-center text-sm font-semibold text-cyan-200 transition hover:bg-cyan-500/20">Satın Al — 350 ₺</a>
+        </div>
+
+        <!-- 1 Ay (Popüler) -->
+        <div class="relative flex flex-col justify-between rounded-2xl border-2 border-emerald-500/60 bg-panel p-6 shadow-lg shadow-emerald-500/5">
+          <span class="absolute -top-3 right-4 rounded-full bg-emerald-500 px-3 py-0.5 font-mono text-[11px] font-bold text-slate-950">POPÜLER</span>
+          <div>
+            <div class="font-mono text-xs text-emerald-400">30 GÜNLÜK LİSANS</div>
+            <h3 class="mt-1 text-xl font-bold text-white">Aylık</h3>
+            <div class="mt-4 flex items-baseline gap-1 font-mono">
+              <span class="text-3xl font-extrabold text-white">1.250</span>
+              <span class="text-sm font-semibold text-emerald-400">₺</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+              <li>• 30 Gün Tam Erişim</li>
+              <li>• Tüm Sürüm Güncellemeleri</li>
+              <li>• Öncelikli Destek</li>
+            </ul>
+          </div>
+          <a href="https://discord.gg/cRuceR5gCH" target="_blank" rel="noopener noreferrer" class="mt-8 block rounded-lg bg-emerald-500 py-2.5 text-center text-sm font-bold text-slate-950 transition hover:bg-emerald-400">Satın Al — 1.250 ₺</a>
+        </div>
+
+        <!-- Lifetime -->
+        <div class="flex flex-col justify-between rounded-2xl border border-borderline bg-panel p-6">
+          <div>
+            <div class="font-mono text-xs text-amber-300">SINIRSIZ ERİŞİM</div>
+            <h3 class="mt-1 text-xl font-bold text-white">Lifetime</h3>
+            <div class="mt-4 flex items-baseline gap-1 font-mono">
+              <span class="text-3xl font-extrabold text-white">1.999</span>
+              <span class="text-sm font-semibold text-amber-300">₺</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+              <li>• Tek Ödeme, Süresiz Kullanım</li>
+              <li>• Gelecek Tüm Sürümler</li>
+              <li>• Doğrudan Destek Kanalı</li>
+            </ul>
+          </div>
+          <a href="https://discord.gg/cRuceR5gCH" target="_blank" rel="noopener noreferrer" class="mt-8 block rounded-lg border border-amber-400/40 bg-amber-400/10 py-2.5 text-center text-sm font-semibold text-amber-200 transition hover:bg-amber-400/20">Satın Al — 1.999 ₺</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SSS -->
+  <section id="sss" class="mx-auto max-w-4xl px-4 py-16 sm:px-6">
+    <h2 class="text-2xl font-bold text-white">Sıkça Sorulan Sorular</h2>
+    <div class="mt-6 space-y-4">
+      <div class="rounded-xl border border-borderline bg-panel p-5">
+        <h3 class="font-semibold text-white">Hangi işletim sistemini destekliyor?</h3>
+        <p class="mt-1.5 text-sm text-slate-400">64-bit Windows 10 ve Windows 11 sistemlerde çalışacak şekilde tasarlanmıştır.</p>
+      </div>
+      <div class="rounded-xl border border-borderline bg-panel p-5">
+        <h3 class="font-semibold text-white">Lisans teslimi nasıl yapılıyor?</h3>
+        <p class="mt-1.5 text-sm text-slate-400">Paket seçiminin ardından Discord sunucumuz üzerinden lisans anahtarın ve kurulum dosyaların paylaşılır.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="iletisim" class="border-t border-borderline bg-panel py-8 text-center font-mono text-xs text-slate-400">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-center gap-2 px-4 sm:flex-row sm:gap-4">
+      <span>LUNYX // ROB RUN EXTERNAL — Tüm hakları saklıdır.</span>
+      <span class="hidden sm:inline">|</span>
+      <a href="https://discord.gg/cRuceR5gCH" target="_blank" rel="noopener noreferrer" class="text-cyan-400 underline-offset-4 hover:underline">Discord Sunucusuna Katıl</a>
+    </div>
+  </footer>
+
+  <script>
+    const state = { box: true, line: true, dist: true, hp: true };
+
+    function renderPreview() {
+      ['1', '2'].forEach((idx) => {
+        const box = document.getElementById(`esp-box-${idx}`);
+        const line = document.getElementById(`esp-line-${idx}`);
+        const dist = document.getElementById(`esp-dist-${idx}`);
+        const hp = document.getElementById(`esp-hp-${idx}`);
+
+        if (box) box.style.visibility = state.box ? 'visible' : 'hidden';
+        if (line) line.style.visibility = state.line ? 'visible' : 'hidden';
+        if (hp) hp.style.display = state.hp ? 'inline' : 'none';
+        if (dist) {
+          const baseText = idx === '1' ? '42m' : '118m';
+          const hpText = idx === '1' ? ' | 100HP' : ' | 84HP';
+          dist.style.visibility = state.dist || state.hp ? 'visible' : 'hidden';
+          dist.innerHTML = `${state.dist ? baseText : ''}<span class="text-emerald-400">${state.hp ? hpText : ''}</span>`;
+        }
+      });
+    }
+
+    function toggleLayer(key, btn) {
+      state[key] = !state[key];
+      const labels = { box: '2D Box', line: 'Snapline', dist: 'Distance', hp: 'Health' };
+      btn.textContent = `${labels[key]}: ${state[key] ? 'AÇIK' : 'KAPALI'}`;
+      if (state[key]) {
+        btn.className = 'rounded border border-cyan-500/40 bg-cyan-500/15 px-2.5 py-1 text-cyan-300';
+      } else {
+        btn.className = 'rounded border border-borderline bg-panel px-2.5 py-1 text-slate-500';
+      }
+      renderPreview();
+    }
+  </script>
+</body>
+</html>
